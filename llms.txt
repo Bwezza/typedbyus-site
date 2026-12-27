@@ -1,0 +1,22 @@
+# Typed By Us
+
+> Typed By Us is a writing and publishing app for magazines, publishers and companies. Teams write and edit together in shared documents, every word is credited to the person who typed it, and readers can see who wrote what by scanning a QR code on the printed edition. It is a Mac app in private early access; a Windows version will follow. Made by Typed By Hand Pty Ltd (ABN 26 680 863 683), 30 Warayama Place, Rozelle NSW, Australia.
+
+## Key facts
+- Who it is for: magazines, publishers, book teams and companies that publish writing.
+- What it does: shared documents where several writers can type at once, each in their own section; a private draft page for each writer; editors comment, suggest or type, and new words are credited to the editor; when an editor approves a document each writer gets a result, Human-Authentic or Not verified.
+- Readers: every edition, document, writer and company can have a QR code and a public reader page. Readers see titles, writers and results; the company chooses whether to show word counts and full text. Detailed typing data is never shown.
+- Books: chapters, title page, contents and bibliography; six citation styles (APA 7, MLA 9, Chicago notes, Chicago author and date, Harvard, IEEE); DOI lookup; footnotes or endnotes; Word export with real notes.
+- Price: US$20 per seat per month for writers, editors and admins. Readers never pay. Nobody is being charged during private early access.
+- Platform: macOS, private early access. Windows later. No public download.
+- Data: stored in Sydney, Australia, with continuous backups, daily snapshots and a tested restore.
+- Related products from the same company: Typed By Me (https://typedbyme.com/) for individuals and Typed By Hand (https://typedbyhand.com/) for schools.
+- Contact: support@typedbyhand.com
+
+## Pages
+- [Home](https://typedbyus.com/): what Typed By Us is, a live sample of who wrote what, price, common questions and the early access waitlist.
+- [How it works](https://typedbyus.com/how-it-works/): the six steps from draft to reader, books and citations, company rules.
+- [Sample reader page](https://typedbyus.com/sample/): what a reader sees after scanning an edition's QR code (made up people).
+- [About](https://typedbyus.com/about/): the company, the team, and how writing is stored and backed up.
+- [Join the waitlist](https://typedbyus.com/early-access/): early access request form.
+- [Privacy notice](https://typedbyus.com/privacy/): what the website collects and why.
